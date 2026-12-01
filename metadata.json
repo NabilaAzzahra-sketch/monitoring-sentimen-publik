@@ -1,0 +1,8 @@
+{
+  "name": "Monitoring Sentimen Publik",
+  "description": "Platform monitoring digital profesional untuk tim Public Relations (Humas) dalam memantau, membersihkan, mengklasifikasikan, dan mengevaluasi sentimen opini publik di media digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
